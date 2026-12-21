@@ -1,12 +1,12 @@
 # Reliability report
 
-Generated 2026-12-18T11:41:32.148Z. Repo `taniafaleevlegion/Legion-projects`. Cursor has no built-in telemetry for these numbers. Each section says where the number came from.
+Generated 2026-12-21T13:44:22.122Z. Repo `taniafaleevlegion/Legion-projects`. Cursor has no built-in telemetry for these numbers. Each section says where the number came from.
 
 ## Flake rate
 
-**5 / 652 executed tests (0.8%)** passed only on retry.
+**5 / 549 executed tests (0.9%)** passed only on retry.
 
-Measured from the Playwright summary annotation on the last 10 completed E2E or Playwright workflow runs (7 had a summary, 0 did not and are excluded). A flaky row in that summary is a test that failed and then passed on retry. Skipped tests are not in the denominator.
+Measured from the Playwright summary annotation on the last 10 completed E2E or Playwright workflow runs (6 had a summary, 0 did not and are excluded). A flaky row in that summary is a test that failed and then passed on retry. Skipped tests are not in the denominator.
 
 - [chromium] › tests/ds5-program-list.spec.ts:123:7 › DS-5 — Program list filtering and display › TC-005 — Program list remains accurate after browser reload @sanity ([run 42887582126](https://github.com/taniafaleevlegion/Legion-projects/actions/runs/42887582126))
 - [chromium] › tests/ds4-delete-program.spec.ts:221:7 › DS-4 — Delete program with confirmation › TC-203 — Delete correct row when two programs have similar display names ([run 42878751730](https://github.com/taniafaleevlegion/Legion-projects/actions/runs/42878751730))
@@ -42,9 +42,9 @@ What it tells us: a generated PR that fails this gate ships a spec the suite can
 
 ## Ask-vs-guess
 
-**0 asked, 0 guessed (1 transcript files).**
+**0 asked, 0 guessed (4 transcript files).**
 
-<!-- ask-vs-guess: asks=0 guesses=0 measured=2026-12-18T11:41:32.148Z -->
+<!-- ask-vs-guess: asks=0 guesses=0 measured=2026-12-21T13:44:22.122Z -->
 
 Measured by reading local Cursor agent transcripts for this repo. An ask is one question on an `AskQuestion` tool call. A guess is an assistant sentence that says it assumed, is assuming, used a best guess, or invented a value. Tool placeholders named "placeholder" are not counted. This run read the transcripts on this machine.
 
