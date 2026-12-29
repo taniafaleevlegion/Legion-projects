@@ -1,17 +1,15 @@
 # Reliability report
 
-Generated 2026-12-28T14:56:43.783Z. Repo `taniafaleevlegion/Legion-projects`. Cursor has no built-in telemetry for these numbers. Each section says where the number came from.
+Generated 2026-12-29T14:05:03.831Z. Repo `taniafaleevlegion/Legion-projects`. Cursor has no built-in telemetry for these numbers. Each section says where the number came from.
 
 ## Flake rate
 
-**4 / 238 executed tests (1.7%)** passed only on retry.
+**2 / 135 executed tests (1.5%)** passed only on retry.
 
-Measured from the Playwright summary annotation on the last 10 completed E2E or Playwright workflow runs (3 had a summary, 0 did not and are excluded). A flaky row in that summary is a test that failed and then passed on retry. Skipped tests are not in the denominator.
+Measured from the Playwright summary annotation on the last 10 completed E2E or Playwright workflow runs (2 had a summary, 0 did not and are excluded). A flaky row in that summary is a test that failed and then passed on retry. Skipped tests are not in the denominator.
 
 - [chromium] › tests/ds5-program-list.spec.ts:123:7 › DS-5 — Program list filtering and display › TC-005 — Program list remains accurate after browser reload @sanity ([run 42887582126](https://github.com/taniafaleevlegion/Legion-projects/actions/runs/42887582126))
 - [chromium] › tests/ds4-delete-program.spec.ts:221:7 › DS-4 — Delete program with confirmation › TC-203 — Delete correct row when two programs have similar display names ([run 42878751730](https://github.com/taniafaleevlegion/Legion-projects/actions/runs/42878751730))
-- [chromium] › tests/ds2-edit-program.spec.ts:74:7 › DS-2 — Edit existing academic program › TC-002 — Program Name update persists and list refreshes immediately ([run 42301199071](https://github.com/taniafaleevlegion/Legion-projects/actions/runs/42301199071))
-- [chromium] › tests/ds2-edit-program.spec.ts:91:7 › DS-2 — Edit existing academic program › TC-003 — Description-only edit leaves Program Name unchanged ([run 42301199071](https://github.com/taniafaleevlegion/Legion-projects/actions/runs/42301199071))
 
 
 What it tells us: a retry pass is an unstable test, not a stable one.
@@ -43,7 +41,7 @@ What it tells us: a generated PR that fails this gate ships a spec the suite can
 
 **0 asked, 0 guessed (1 transcript files).**
 
-<!-- ask-vs-guess: asks=0 guesses=0 measured=2026-12-28T14:56:43.783Z -->
+<!-- ask-vs-guess: asks=0 guesses=0 measured=2026-12-29T14:05:03.831Z -->
 
 Measured by reading local Cursor agent transcripts for this repo. An ask is one question on an `AskQuestion` tool call. A guess is an assistant sentence that says it assumed, is assuming, used a best guess, or invented a value. Tool placeholders named "placeholder" are not counted. This run read the transcripts on this machine.
 
